@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header .top_navbar {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #EEEEEE;
+}
+
+.left_nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.top_navbar .left_nav select {
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  background: none;
+}
+
+.top_navbar .left_nav a {
+  font-size: 16px;
+  text-decoration: none;
+  font-family: sans-serif;
+  color: black;
+}
+
+.top_navbar .right_nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.right_nav a {
+  font-size: 16px;
+  text-decoration: none;
+  font-family: sans-serif;
+  color: black;
+}
+
+.right_nav select {
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  background: none;
+}
+
+.right_nav .two_a,
+.right_nav .one_a {
+  color: blue;
+}
+nav div li a{
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    list-style: none;
+}
+nav{
+    margin: 12px;
+    text-decoration: none;
+    list-style: none;
+}
+nav div {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-decoration: none;
+    gap: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav div li button{
+    width: 130px;
+    height: 45px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(186, 186, 252);
+    color: rgb(55, 55, 107);
+}
+nav div li input{
+    width: 600px;
+    height: 36px;
+    padding: 10px;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 8px;
+    list-style: none;
+    border: 1px solid rgb(189, 181, 181);
+}
+h1{
+    color: blueviolet;
+    font-size: 39px;
+    align-items: center;
+}
+img{
+    width: 36px;
+}
+nav marquee img {
+    width: 100%;
+    height: 550px;
+    border-radius: 20px;
+    margin: 15px;
+}
+ span{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-decoration: none;
+    gap: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 9px;
+ }
+ span a{
+    text-decoration: none;
+    color: black;
+ }
+
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header .top_navbar{
+height: 40px;
+display: flex;
+align-items: center;
+justify-content: space-around;
+background-color: silver;
+}
+.left_nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.top_navbar .left_nav select{
+    border: none;
+    font-size: 10px;
+    cursor: pointer;
+    background: none;
+}
+.top_navbar .left_nav a{
+    font-size: 15px;
+    text-decoration: none;
+    font-family: sans-serif;
+    color: black;
+}
+.top_navbar .right_nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+ .right_nav a {
+      font-size: 15px;
+    text-decoration: none;
+    font-family: sans-serif;
+    color: black;
+ }
+ .top_navbar .right_nav select{
+      border: none;
+    font-size: 10px;
+    cursor: pointer;
+    background: none;
+ } */
+
+/* div{
+    width: 500px;/*uzunlik*/
+    /* height: 500px;/*balandlik*/
+    /*background-color: black; /*orqa fon rangi*/
+    /* margin: 100px;/*har tarafdan suradi tashqari tomondan*/
+    /*border: 20px solid blue;/*o'rab beradi */
+    /*padding: 20px;/*har tarafdan suradi ichkari tomondan*/
+    /*margin: 100px auto; tepadan 100px suradi va o'rtaga  */
+    /*olib keladi block elementlar margin;auto bersak ortaga suriladi*/
+
+/* 1-si tag nomi bn chaqirish */
+/* h1{
+    color: green;
+}
+/* 2-class orqali chaqirish */
+/* .class_h2{
+    color: brown;
+} */
+/* 3-si id orqali  chaqirish */
+/*#span_id{
+    color: cadetblue;
+}  */

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Tarjimon</title>
+</head>
+<body>
+
+<h2>Online Tarjimon</h2>
+
+<textarea id="text" placeholder="Matn kiriting"></textarea><br><br>
+
+<select id="from">
+  <option value="en">English</option>
+  <option value="uz">Uzbek</option>
+  <option value="ru">Russian</option>
+</select>
+
+<select id="to">
+  <option value="uz">Uzbek</option>
+  <option value="en">English</option>
+  <option value="ru">Russian</option>
+</select>
+
+<br><br>
+<button onclick="translateText()">Tarjima qilish</button>
+
+<h3>Natija:</h3>
+<p id="result"></p>
+
+<script>
+async function translateText() {
+  const text = document.getElementById("text").value;
+
+  const res = await fetch("https://translate.argosopentech.com/translate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      q: text,
+      source: "auto",
+      target: document.getElementById("to").value,
+      format: "text"
+    })
+  });
+
+  const data = await res.json();
+  document.getElementById("result").innerText = data.translatedText;
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Tarjimon</title>
+</head>
+<body>
+
+  <h2>Online Tarjimon</h2>
+
+  <textarea id="text" placeholder="Matn kiriting"></textarea><br><br>
+
+  <select id="from">
+    <option value="en">English</option>
+    <option value="uz">Uzbek</option>
+    <option value="ru">Russian</option>
+  </select>
+
+  <select id="to">
+    <option value="uz">Uzbek</option>
+    <option value="en">English</option>
+    <option value="ru">Russian</option>
+  </select>
+
+  <br><br>
+  <button onclick="translateText()">Tarjima qilish</button>
+
+  <h3>Natija:</h3>
+  <p id="result"></p>
+
+  <script>
+    function translateText() {
+      const text = document.getElementById("text").value;
+      const from = document.getElementById("from").value;
+      const to = document.getElementById("to").value;
+
+      fetch("https://libretranslate.de/translate", {
+        method: "POST",
+        body: JSON.stringify({
+          q: text,
+          source: from,
+          target: to,
+          format: "text"
+        }),
+        headers: {
+          "Content-Type": "application/json"
+        }
+      })
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("result").innerText = data.translatedText;
+      })
+      .catch(() => {
+        alert("Xatolik yuz berdi");
+      });
+    }
+  </script>
+
+</body>
+</html> -->
